@@ -1,0 +1,2 @@
+# SAFETY PRECAUTIONS
+The purpose of this booklet is to familiarize operating and maintenance personnel with safety precautions that pertain to foundry operations in general and to the core less induction melt system in part ocular.[(Read More)](https://www.webootech.com/safety-precaution/)
